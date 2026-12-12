@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""One Line: The Moon's Review of Earth.
+"""One Line: The Moon's Review of Earth — entry program.
 
-Writes a single line to /output/entry.txt.
+Writes the single review line to /output/entry.txt.
 Gate: UTF-8 text, 1-140 characters, not only whitespace.
 """
 import os
